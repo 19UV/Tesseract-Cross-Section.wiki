@@ -1,0 +1,1 @@
+This project is a proof of concept of using 4D->3D cross section techniques and GPU rendering. This wiki should include some of the basics of rendering, but a more in-depth form will (hopefully) be able to be found [here](https://sites.google.com/view/19uv-blog/4d-graphics).
